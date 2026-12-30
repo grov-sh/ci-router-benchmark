@@ -89,7 +89,9 @@
     },
     {
       "id": "luxor-hosted-4vcpu",
-      "formerIds": ["tenki-hosted-4vcpu"],
+      "formerIds": [
+        "tenki-hosted-4vcpu"
+      ],
       "provider": "luxor",
       "runsOn": "luxor-ubuntu-medium-4c-8g",
       "vcpu": 4,
@@ -246,6 +248,20 @@
         "backend": null
       },
       "note": "Jog native CI runner (label jog-4vcpu: 4 vCPU, 16 GB, Ubuntu 24.04 x86_64 with GitHub's ubuntu-24.04 runner software, fresh machine per job; sibling labels jog, jog-8vcpu, jog-16vcpu, jog-32vcpu and jog-max-*; usejog.com/docs/runners, read 2026-12-22), through the Jog CI GitHub App (ci-router organization installation 195807614, repository selection 'selected'). Enabled for explicit pilot dispatches on 2026-12-22 after the owner installed the App and asked for Jog to be qualified; this enablement does not prove that the App was granted this repository, the organization's runner group admits public repositories (Jog needs 'Allow public repositories' ticked on it) or the organization is off Jog's waitlist with credit loaded, so the first dispatch is the proof and a job that stays queued or fails with JOG-101/JOG-102 is not a measurement. Jog accepts workflow_dispatch from a user with write access in public repositories. The list price is on the linked page (usejog.com/pricing.md, read 2026-12-22); no rate is recorded here and nothing is invoice-checked. Terms of service (usejog.com/legal, updated 2026-12-15) have no benchmark, comparison or publication clause; they bar resale of Jog. Jog caches package downloads and checkouts automatically with no workflow setup (usejog.com/docs/cache), and an owner can turn each automatic cache off on the account's Cache page: that setting is not recorded here, so a cold job's first downloads may be served from Jog's cache and cold rows are not comparable to a cache-free cold row until it is recorded. No cache backend is recorded, cold jobs never call actions/cache from this suite and warm mode stays blocked. Once enabled: one explicit workload and one repetition per dispatch, serial, no retry until success. Read each job's fingerprint for the CPU model. The 15-minute job timeout is not a billing cap."
+    },
+    {
+      "id": "grov-hosted-4vcpu-arm64",
+      "provider": "grov",
+      "runsOn": "grov-linux-arm64-4vcpu",
+      "vcpu": 4,
+      "memoryGb": 16,
+      "image": "ubuntu-24.04",
+      "enabled": true,
+      "hostedRunner": true,
+      "cache": {
+        "backend": null
+      },
+      "note": "grov native CI runner (label grov-linux-arm64-4vcpu: 4 vCPU, 16 GB, Ubuntu 24.04 ARM64, fresh ephemeral hardware-isolated microVM per job; Compute PAYG $0/mo seat fee, $10 min prepaid balance, billed per active millisecond at $0.0045/min for 4-vCPU Linux ARM64 per grov.sh/pricing). Installed via the grov-sh GitHub App (https://github.com/apps/grov-sh) with Allow Public Repositories enabled. Terms of service (grov.sh/terms-of-service) allow public benchmarking and comparison. Cold jobs use no cache backend."
     }
   ]
 }

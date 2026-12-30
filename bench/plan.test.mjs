@@ -158,7 +158,7 @@ test('the Namespace, Celesto and Blacksmith routes are their own 4 vCPU identiti
 test('unqualified hosted routes remain disabled, including the documented Luxor configuration; the Archil and Jog 4-vCPU pilots are enabled and Avrea is disabled again (SYL-858)', () => {
   const routeFile = JSON.parse(readFileSync(join(root, 'routes.json'), 'utf8')).routes;
   const routes = readRoutes(join(root, 'routes.json'));
-  assert.deepEqual(routes.filter((r) => r.enabled).map((r) => r.id), ['github-hosted-4vcpu', 'depot-ubuntu-2vcpu', 'depot-ubuntu-4vcpu', 'boat-4vcpu', 'instabox-4vcpu', 'namespace-hosted-4vcpu', 'celesto-hosted-4vcpu', 'blacksmith-hosted-4vcpu', 'archil-hosted-4vcpu', 'jog-hosted-4vcpu']);
+  assert.deepEqual(routes.filter((r) => r.enabled).map((r) => r.id), ['github-hosted-4vcpu', 'depot-ubuntu-2vcpu', 'depot-ubuntu-4vcpu', 'boat-4vcpu', 'instabox-4vcpu', 'namespace-hosted-4vcpu', 'celesto-hosted-4vcpu', 'blacksmith-hosted-4vcpu', 'archil-hosted-4vcpu', 'jog-hosted-4vcpu', 'grov-hosted-4vcpu-arm64']);
   const archil = routes.find((r) => r.id === 'archil-hosted-4vcpu');
   assert.equal(archil.provider, 'archil');
   assert.equal(archil.runsOn, 'archil-ubuntu-24.04-4cpu');
