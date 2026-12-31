@@ -1,0 +1,338 @@
+{
+  "total_count": 4,
+  "jobs": [
+    {
+      "id": 163701927275,
+      "run_id": 52878725367,
+      "workflow_name": "benchmark",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/runs/52878725367",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWn8nMM8AAAAmHWUtaw",
+      "head_sha": "e9b9be2fb6e5530e190f235b8a531a5d7c38b496",
+      "url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/jobs/163701927275",
+      "html_url": "https://github.com/grov-sh/ci-router-benchmark/actions/runs/52878725367/job/163701927275",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T01:27:36Z",
+      "started_at": "2026-12-31T01:27:38Z",
+      "completed_at": "2026-12-31T01:27:54Z",
+      "name": "plan",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-31T01:27:38Z",
+          "completed_at": "2026-12-31T01:27:39Z"
+        },
+        {
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-31T01:27:39Z",
+          "completed_at": "2026-12-31T01:27:40Z"
+        },
+        {
+          "name": "node",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-31T01:27:40Z",
+          "completed_at": "2026-12-31T01:27:44Z"
+        },
+        {
+          "name": "validate benchmark scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-31T01:27:44Z",
+          "completed_at": "2026-12-31T01:27:53Z"
+        },
+        {
+          "name": "matrix",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-31T01:27:53Z",
+          "completed_at": "2026-12-31T01:27:53Z"
+        },
+        {
+          "name": "Post node",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-31T01:27:53Z",
+          "completed_at": "2026-12-31T01:27:53Z"
+        },
+        {
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-31T01:27:53Z",
+          "completed_at": "2026-12-31T01:27:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-31T01:27:53Z",
+          "completed_at": "2026-12-31T01:27:53Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/check-runs/163701927275",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000242072,
+      "runner_name": "GitHub Actions 1000242072",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    },
+    {
+      "id": 163702056753,
+      "run_id": 52878725367,
+      "workflow_name": "benchmark",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/runs/52878725367",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWn8nMM8AAAAmHWcnMQ",
+      "head_sha": "e9b9be2fb6e5530e190f235b8a531a5d7c38b496",
+      "url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/jobs/163702056753",
+      "html_url": "https://github.com/grov-sh/ci-router-benchmark/actions/runs/52878725367/job/163702056753",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T01:27:54Z",
+      "started_at": "2026-12-31T01:28:44Z",
+      "completed_at": "2026-12-31T01:37:30Z",
+      "name": "run grov-hosted-4vcpu-arm64 node-typescript 1",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-31T01:28:45Z",
+          "completed_at": "2026-12-31T01:28:47Z"
+        },
+        {
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-31T01:28:47Z",
+          "completed_at": "2026-12-31T01:28:48Z"
+        },
+        {
+          "name": "fingerprint",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-31T01:28:48Z",
+          "completed_at": "2026-12-31T01:28:49Z"
+        },
+        {
+          "name": "cache paths",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 4,
+          "started_at": "2026-12-31T01:28:49Z",
+          "completed_at": "2026-12-31T01:28:49Z"
+        },
+        {
+          "name": "restore cache",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 5,
+          "started_at": "2026-12-31T01:28:49Z",
+          "completed_at": "2026-12-31T01:28:49Z"
+        },
+        {
+          "name": "measure restore",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-31T01:28:49Z",
+          "completed_at": "2026-12-31T01:28:49Z"
+        },
+        {
+          "name": "setup",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-31T01:28:49Z",
+          "completed_at": "2026-12-31T01:29:07Z"
+        },
+        {
+          "name": "work",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-31T01:29:07Z",
+          "completed_at": "2026-12-31T01:37:26Z"
+        },
+        {
+          "name": "upload fingerprint",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-31T01:37:26Z",
+          "completed_at": "2026-12-31T01:37:27Z"
+        },
+        {
+          "name": "Post checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-31T01:37:27Z",
+          "completed_at": "2026-12-31T01:37:28Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-31T01:37:28Z",
+          "completed_at": "2026-12-31T01:37:28Z"
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/check-runs/163702056753",
+      "labels": [
+        "grov-linux-arm64-4vcpu"
+      ],
+      "runner_id": 9,
+      "runner_name": "ws-ci-895fd4ff-57ecad98",
+      "runner_group_id": 1,
+      "runner_group_name": "Default"
+    },
+    {
+      "id": 163702058829,
+      "run_id": 52878725367,
+      "workflow_name": "benchmark",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/runs/52878725367",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWn8nMM8AAAAmHWcvTQ",
+      "head_sha": "e9b9be2fb6e5530e190f235b8a531a5d7c38b496",
+      "url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/jobs/163702058829",
+      "html_url": "https://github.com/grov-sh/ci-router-benchmark/actions/runs/52878725367/job/163702058829",
+      "status": "completed",
+      "conclusion": "skipped",
+      "created_at": "2026-12-31T01:27:55Z",
+      "started_at": "2026-12-31T01:27:55Z",
+      "completed_at": "2026-12-31T01:27:54Z",
+      "name": "prime ${{ matrix.route.id }} ${{ matrix.workload }}",
+      "steps": [],
+      "check_run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/check-runs/163702058829",
+      "labels": [],
+      "runner_id": null,
+      "runner_name": null,
+      "runner_group_id": null,
+      "runner_group_name": null
+    },
+    {
+      "id": 163706134095,
+      "run_id": 52878725367,
+      "workflow_name": "benchmark",
+      "head_branch": "main",
+      "run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/runs/52878725367",
+      "run_attempt": 1,
+      "node_id": "CR_kwDOWn8nMM8AAAAmHaVeTw",
+      "head_sha": "e9b9be2fb6e5530e190f235b8a531a5d7c38b496",
+      "url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/actions/jobs/163706134095",
+      "html_url": "https://github.com/grov-sh/ci-router-benchmark/actions/runs/52878725367/job/163706134095",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-31T01:37:30Z",
+      "started_at": "2026-12-31T01:37:32Z",
+      "completed_at": null,
+      "name": "collect",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-31T01:37:32Z",
+          "completed_at": "2026-12-31T01:37:33Z"
+        },
+        {
+          "name": "checkout",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-31T01:37:33Z",
+          "completed_at": "2026-12-31T01:37:34Z"
+        },
+        {
+          "name": "node",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-31T01:37:34Z",
+          "completed_at": "2026-12-31T01:37:39Z"
+        },
+        {
+          "name": "download fingerprints",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-31T01:37:39Z",
+          "completed_at": "2026-12-31T01:37:40Z"
+        },
+        {
+          "name": "collect",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 5,
+          "started_at": "2026-12-31T01:37:40Z",
+          "completed_at": null
+        },
+        {
+          "name": "archive raw data",
+          "status": "pending",
+          "conclusion": null,
+          "number": 6,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "publish to the results branch",
+          "status": "pending",
+          "conclusion": null,
+          "number": 7,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post node",
+          "status": "pending",
+          "conclusion": null,
+          "number": 13,
+          "started_at": null,
+          "completed_at": null
+        },
+        {
+          "name": "Post checkout",
+          "status": "pending",
+          "conclusion": null,
+          "number": 14,
+          "started_at": null,
+          "completed_at": null
+        }
+      ],
+      "check_run_url": "https://api.github.com/repos/grov-sh/ci-router-benchmark/check-runs/163706134095",
+      "labels": [
+        "ubuntu-24.04"
+      ],
+      "runner_id": 1000242073,
+      "runner_name": "GitHub Actions 1000242073",
+      "runner_group_id": 0,
+      "runner_group_name": "GitHub Actions"
+    }
+  ]
+}
